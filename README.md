@@ -1,5 +1,14 @@
 # Helios — Binance USD-M testnet trading bot
 
+Helios is looking for developers to help improve its Python engine, browser dashboard, and strategy research. New contributors can work with simulated trades and synthetic data without Binance credentials.
+
+Start with the [contributor guide and starter tasks](CONTRIBUTING.md). To claim a task or suggest one, [open a GitHub issue](https://github.com/pathiabhinavreddy/helios-bot/issues).
+
+## Contributors
+
+- [Abhinav Reddy (@pathiabhinavreddy)](https://github.com/pathiabhinavreddy) — project owner and maintainer.
+- [OpenAI Codex](https://openai.com/codex/) — AI development contributor. Helped implement the bot, its tests, and documentation.
+
 **17 November update:** Current testnet uses the experimental [adaptive trade calculator](CALCULATOR.md), up to 30x leverage and 2x-equity notional cap. Per-trade ATR/structure stops and cost-adjusted targets supersede the fixed-exit settings described below. 257 automated tests pass. No win-rate improvement has been established.
 
 The engine autonomously scans 30 crypto perpetual pairs using closed 1m TRAMA/trendline-break signals with selective 5m trend, volume and momentum confirmation. It has a local dashboard, SQLite history, adaptive isolated leverage and exchange-held protective orders. Python 3.11+ on macOS/Linux; stdlib core plus websockets for public display feeds.
